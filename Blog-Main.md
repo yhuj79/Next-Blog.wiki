@@ -43,12 +43,9 @@ export async function getServerSideProps(context) {
 
 **SSR(getServerSideProps)** 을 통해 데이터 출력
 
-먼저 접속한 블로그가 데이터에 존재하는 user인지 확인
-
-존재하지 않으면 notFound return
-
-존재할 경우 해당 user의 post를 return
-
+먼저 접속한 블로그가 데이터에 존재하는 user인지 확인<br>
+존재하지 않으면 notFound return<br>
+존재할 경우 해당 user의 post를 return<br>
 sortDate로 post를 최신순으로 정렬
 
 ### [Category](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Category.js)
