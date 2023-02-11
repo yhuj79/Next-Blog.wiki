@@ -1,6 +1,6 @@
 <img align=top src=https://raw.githubusercontent.com/yhuj79/Next-Blog/main/assets/1.png width=400>
 
-### [pages/[email]/index.js](https://github.com/yhuj79/Next-Blog/wiki/Blog-Post)
+### [pages/[email]/index.js](https://github.com/yhuj79/Next-Blog/blob/main/client/pages/%5Bemail%5D/index.js)
 
 Blog의 글 목록을 [PostList](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/PostList.js) 컴포넌트 반복해서 출력
 
