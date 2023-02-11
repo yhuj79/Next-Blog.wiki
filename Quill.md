@@ -1,10 +1,10 @@
 ### [components/Quill,.js](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Quill.js)
 
-블로그의 새 글 작성과 기존 글 수정을 담당
+블로그의 새 글 작성, 글 수정을 담당
 
 수정의 경우 existingContents props를 받아 input에 삽입
 
-### Dynamic Import
+### [Dynamic Import](https://nextjs.org/docs/advanced-features/dynamic-import)
 
 에디터는 모두 브라우저의 객체를 참조하기 때문에 Next.js에서 Quill은 SSR을 끄고 사용해야 한다.
 
@@ -57,7 +57,7 @@ const ReactQuill = dynamic(
   };
 ```
 
-Quill에 이미지를 넣을 때 base64 형식의 img src로 에디터에 저장이 되는데, 이게 너무 길어 서버에 저장이 되지 않는 이슈가 있음
+Quill에 이미지를 넣으면 base64 형식으로 에디터에 저장이 되는데, 문자열이 너무 길어서 서버에 저장이 되지 않는 이슈가 있음
 
 따라서 이런 방식을 사용하지 않고 이미지 업로드 시 firebase storage에 파일을 올리고 업로드된 이미지 주소를 에디터에 삽입
 
