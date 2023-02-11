@@ -4,5 +4,5 @@
 
 접속 초기 화면
 
-로그인 시 session에 user가 생성됨
+로그인 시 session에 user가 생성됨<br>
 session에 user가 있으면 user의 블로그로 이동하는 버튼 표시
