@@ -30,7 +30,7 @@ export async function getServerSideProps(context) {
 
 user.about 출력
 
-### dangerouslySetInnerHTML
+### [dangerouslySetInnerHTML](https://reactjs.org/docs/dom-elements.html)
 
 post content와 마찬가지로 about html을 dangerouslySetInnerHTML, DOMPurify를 사용하여 출력
 
