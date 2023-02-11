@@ -6,6 +6,4 @@
 
 본문의 경우 [React-Quill](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Quill.js) 사용
 
-
-
-채우지 않은 input이 있으면 Modal로 경고창이 실행됨
+입력된 값들을 DB에 fetch (만약 채우지 않은 input이 있으면 경고 Modal이 실행됨)
