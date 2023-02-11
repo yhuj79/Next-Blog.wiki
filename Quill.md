@@ -1,0 +1,64 @@
+### [components/Quill,.js](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Quill.js)
+
+블로그의 새 글 작성과 기존 글 수정을 담당
+
+수정의 경우 existingContents props를 받아 input에 삽입
+
+### Dynamic Import
+
+에디터는 모두 브라우저의 객체를 참조하기 때문에 Next.js에서 Quill은 SSR을 끄고 사용해야 한다.
+
+```javascript
+const ReactQuill = dynamic(
+  async () => {
+    const { default: RQ } = await import("react-quill");
+    return ({ forwardedRef, ...props }) => <RQ ref={forwardedRef} {...props} />;
+  },
+  {
+    ssr: false,
+  }
+);
+```
+
+참조 : https://velog.io/@kip/ssr%EC%8B%9C-%EC%97%90%EB%94%94%ED%84%B0-%EC%A0%81%EC%9A%A9dynamic
+
+### ImageHandler
+
+```javascript
+  const imageHandler = () => {
+    const input = document.createElement("input");
+    input.setAttribute("type", "file");
+    input.setAttribute("accept", "image/*");
+    input.click();
+
+    input.addEventListener("change", async () => {
+      const editor = quillRef.current.getEditor();
+      const file = input.files[0];
+      const range = editor.getSelection(true);
+      setLoadQuill(true);
+
+      try {
+        const storageRef = ref(
+          storage,
+          `user/${sliceEmail}/contents/${Date.now()}`
+        );
+        await uploadBytes(storageRef, file).then((snapshot) => {
+          getDownloadURL(snapshot.ref).then((url) => {
+            editor.insertEmbed(range.index, "image", url);
+            editor.setSelection(range.index + 1);
+            setLoadQuill(false);
+          });
+        });
+      } catch (error) {
+        setLoadQuill(false);
+        console.log(error);
+      }
+    });
+  };
+```
+
+Quill에 이미지를 업로드 시 base64 형식의 img src로 에디터에 저장이 되는데, 이게 너무 길어 서버에 저장이 되지 않는 이슈가 있음
+
+따라서 이런 방식을 사용하지 않고 이미지 업로드 시 firebase storage에 파일이 업로드되고 업로드된 이미지 주소를 에디터에 삽입
+
+Quill 이미지 처리 방식에 대해서 추후 블로그 포스팅 예정
