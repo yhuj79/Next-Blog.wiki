@@ -1,0 +1,1 @@
+https://github.com/yhuj79/Next-Blog/blob/main/client/pages/%5Bemail%5D/write.js
