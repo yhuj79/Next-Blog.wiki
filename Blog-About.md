@@ -4,6 +4,8 @@
 
 Blog 자기소개 페이지
 
+**SSG(getStaticPaths, getStaticProps)** 사용
+
 post content와 마찬가지로 about html을 dangerouslySetInnerHTML, DOMPurify을 사용하여 출력
 
 ```javascript
