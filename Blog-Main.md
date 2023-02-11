@@ -4,6 +4,8 @@
 
 Blog의 글 목록을 [PostList](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/PostList.js) 컴포넌트 반복해서 출력
 
+session의 user와 blog의 user가 일치하면 [글을 수정, 삭제 할 수 있는 컴포넌트](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Edit.js)가 나타남
+
 ```javascript
 export async function getServerSideProps(context) {
   const user = await prisma.user.findMany({
