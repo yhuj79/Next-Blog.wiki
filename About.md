@@ -1,0 +1,55 @@
+<img width="400" alt="스크린샷 2023-02-11 오후 10 49 36" src="https://user-images.githubusercontent.com/96750543/218261495-2f2c87ad-bd2e-426e-add3-75ffc50bc799.png">
+
+### [pages/[email]/about/index.js](https://github.com/yhuj79/Next-Blog/blob/main/client/pages/%5Bemail%5D/about/index.js)
+
+Blog 자기소개 페이지
+
+### [Server-Side-Rendering](https://nextjs.org/docs/basic-features/data-fetching/get-server-side-props)
+
+```javascript
+export async function getServerSideProps(context) {
+  const user = await prisma.user.findMany({
+    where: {
+      email: `${context.params.email}@gmail.com`,
+    },
+  });
+  const email = context.params.email;
+
+  if (user.length > 0) {
+    const email = context.params.email;
+    return {
+      props: { user, email },
+    };
+  } else {
+    return {
+      notFound: true,
+    };
+  }
+}
+```
+
+user.about 출력
+
+### dangerouslySetInnerHTML
+
+post content와 마찬가지로 about html을 dangerouslySetInnerHTML, DOMPurify를 사용하여 출력
+
+dangerouslySetInnerHTML은 사용자가 입력할 수 있는 HTML 태그 부분에 악의적인 스크립트가 포함된 코드를 삽입해서
+사용자의 정보를 가져오는 XSS(Cross Site Scripting) 공격의 위험이 있기 때문에 XSS 공격을 방지하는 
+DOMPurify를 함께 사용하였음
+
+```javascript
+<div
+  className="view ql-editor"
+  id={styles.article}
+  dangerouslySetInnerHTML={{
+    __html: DOMPurify.sanitize(m.content),
+  }}
+/>
+```
+
+### [pages/[email]/about/edit.js](https://github.com/yhuj79/Next-Blog/blob/main/client/pages/%5Bemail%5D/about/edit.js)
+
+블로그의 소개 글 업데이트
+
+React-Quill 사용, 입력된 html 값을 DB에 fetch
