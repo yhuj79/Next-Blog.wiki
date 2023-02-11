@@ -13,11 +13,11 @@ session의 user와 blog의 user가 일치하면 [글을 수정, 삭제 할 수 �
 문자열로 이루어진 content html을 dangerouslySetInnerHTML, DOMPurify을 사용하여 출력
 
 ```javascript
-          <div
-            className="view ql-editor"
-            id={styles.article}
-            dangerouslySetInnerHTML={{
-              __html: DOMPurify.sanitize(m.content),
-            }}
-          />
+<div
+  className="view ql-editor"
+  id={styles.article}
+  dangerouslySetInnerHTML={{
+    __html: DOMPurify.sanitize(m.content),
+  }}
+/>
 ```
