@@ -49,9 +49,3 @@ export async function getServerSideProps(context) {
 존재하지 않으면 notFound return<br>
 존재할 경우 해당 user의 post를 return<br>
 sortDate로 post를 최신순으로 정렬
-
-### [Category](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Category.js)
-
-모든 글의 카테고리 리스트
-
-클릭 시 해당 카테고리의 글만 출력하는 페이지로 이동
