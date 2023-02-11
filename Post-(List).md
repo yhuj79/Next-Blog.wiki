@@ -2,7 +2,7 @@
 
 ### [pages/[email]/index.js](https://github.com/yhuj79/Next-Blog/blob/main/client/pages/%5Bemail%5D/index.js)
 
-Blog의 글 목록을 [PostList](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/PostList.js) 컴포넌트 반복해서 출력
+Blog의 글 목록 페이지 ([PostList](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/PostList.js))
 
 session의 user와 blog의 user가 일치하면 [글을 수정, 삭제 할 수 있는 컴포넌트](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Edit.js)가 나타남
 
