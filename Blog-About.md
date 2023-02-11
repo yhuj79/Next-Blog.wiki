@@ -20,4 +20,4 @@ post content와 마찬가지로 about html을 dangerouslySetInnerHTML, DOMPurify
 
 블로그의 자기소개글을 업데이트
 
-React-Quill 사용, 입력된 html 값을 DB에 push
+React-Quill 사용, 입력된 html 값을 DB에 fetch
