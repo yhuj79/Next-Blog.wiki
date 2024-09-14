@@ -1,3 +1,5 @@
+<img align=top src=https://github.com/user-attachments/assets/a33aadb7-e45b-4a4f-9290-e500d9f0399f width=500>
+
 ### [components/Quill,.js](https://github.com/yhuj79/Next-Blog/blob/main/client/src/components/Quill.js)
 
 블로그의 새 글 작성, 글 수정을 담당
