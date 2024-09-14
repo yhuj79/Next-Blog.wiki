@@ -1,4 +1,4 @@
-<img align=top src=https://raw.githubusercontent.com/yhuj79/Next-Blog/main/assets/1.png width=400>
+<img align=top src=https://raw.githubusercontent.com/yhuj79/Next-Blog/main/assets/2.png width=500>
 
 ### [pages/[email]/index.js](https://github.com/yhuj79/Next-Blog/blob/main/client/pages/%5Bemail%5D/index.js)
 
