@@ -1,4 +1,4 @@
-<img width="600" alt="스크린샷 2023-02-11 오후 9 17 43" src="https://user-images.githubusercontent.com/96750543/218257501-fa85b0fa-9999-4598-8f6f-bafbe0d0cc4f.png" />
+<img width="500" alt="" src="https://raw.githubusercontent.com/yhuj79/Next-Blog/main/assets/1.png" />
 
 ### [pages/index.js](https://github.com/yhuj79/Next-Blog/blob/main/client/pages/index.js)
 
